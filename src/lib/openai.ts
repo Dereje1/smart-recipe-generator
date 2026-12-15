@@ -17,7 +17,7 @@ import {
 const openai = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
 });
-export const OPENAI_TEXT_MODEL = process.env.OPENAI_TEXT_MODEL || 'gpt-5-mini';
+export const OPENAI_TEXT_MODEL = process.env.OPENAI_TEXT_MODEL || 'gpt-6.1-terra';
 
 // Save OpenAI responses in the database for logging/tracking
 type SaveOpenaiResponsesType = {
